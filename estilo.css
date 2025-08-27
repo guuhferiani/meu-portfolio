@@ -1,8 +1,16 @@
 /* CSS Externo */
 
+/* Definir as cores Tema Dark */
+/* raiz */
+:root,
+:root[data-theme='dark'] {
+    --cor-fundo: #1b1b1b;
+    --cor-texto: #e9e9e9;
+}
+
 body {
-    background: #1b1b1b; /* cor fundo */
-    color: #e9e9e9; /* cor TEXTOS */
+    background: ; /* cor fundo */
+    color: ; /* cor TEXTOS */
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
@@ -15,4 +23,25 @@ ul {
     list-style: none;  /* Estilo de Lista */
 }
 
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background: red;
+    border-bottom: 5px solid #fff;
+}
+
+.menu-desktop {
+    background: blue;
+    display: none;
+    /* esconde o menu desktop */
+}
+
+/* Medidas Responsivas */
+@media (min-width: 768px) {
+    .menu-desktop {
+        display: flex;
+    }
+}
 
